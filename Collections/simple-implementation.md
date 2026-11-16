@@ -16,6 +16,7 @@
 * [Bulls and cows](../Solutions/B/bulls-and-cows)
 * [Calculate amount paid in taxes](../Solutions/C/calculate-amount-paid-in-taxes)
 * [Calculate delayed arrival time](../Solutions/C/calculate-delayed-arrival-time)
+* [Calculate digit sum of a string](../Solutions/C/calculate-digit-sum-of-a-string)
 * [Can place flowers](../Solutions/C/can-place-flowers)
 * [Categorize box according to criteria](../Solutions/C/categorize-box-according-to-criteria)
 * [Check distances between same letters](../Solutions/C/check-distances-between-same-letters)
