@@ -65,6 +65,7 @@
 * [Number of subarrays that match a pattern i](../Solutions/N/number-of-subarrays-that-match-a-pattern-i)
 * [Number of subarrays that match a pattern ii](../Solutions/N/number-of-subarrays-that-match-a-pattern-ii)
 * [Palindrome pairs](../Solutions/P/palindrome-pairs)
+* [Smallest unique subarray](../Solutions/S/smallest-unique-subarray)
 * [String transformation](../Solutions/S/string-transformation)
 * [Sum of prefix scores of strings](../Solutions/S/sum-of-prefix-scores-of-strings)
 

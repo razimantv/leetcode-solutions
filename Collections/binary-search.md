@@ -90,6 +90,7 @@
 * [Smallest divisible digit product ii](../Solutions/S/smallest-divisible-digit-product-ii)
 * [Smallest substring with identical characters i](../Solutions/S/smallest-substring-with-identical-characters-i)
 * [Smallest substring with identical characters ii](../Solutions/S/smallest-substring-with-identical-characters-ii)
+* [Smallest unique subarray](../Solutions/S/smallest-unique-subarray)
 * [Sorted gcd pair queries](../Solutions/S/sorted-gcd-pair-queries)
 * [Split array largest sum](../Solutions/S/split-array-largest-sum) ⭐ 
 * [Two best non overlapping events](../Solutions/T/two-best-non-overlapping-events)
