@@ -132,6 +132,7 @@
 * [Maximum energy boost from two drinks](../Solutions/M/maximum-energy-boost-from-two-drinks)
 * [Maximum length of repeated subarray](../Solutions/M/maximum-length-of-repeated-subarray)
 * [Maximum multiplication score](../Solutions/M/maximum-multiplication-score)
+* [Maximum number of items from sale i](../Solutions/M/maximum-number-of-items-from-sale-i)
 * [Maximum number of points with cost](../Solutions/M/maximum-number-of-points-with-cost)
 * [Maximum path score in a grid](../Solutions/M/maximum-path-score-in-a-grid)
 * [Maximum points tourist can earn](../Solutions/M/maximum-points-tourist-can-earn)
@@ -280,6 +281,7 @@
 * [Find the maximum sequence value of array](../Solutions/F/find-the-maximum-sequence-value-of-array)
 * [Find the sum of the power of all subsequences](../Solutions/F/find-the-sum-of-the-power-of-all-subsequences)
 * [Length of the longest subsequence that sums to target](../Solutions/L/length-of-the-longest-subsequence-that-sums-to-target)
+* [Maximum number of items from sale i](../Solutions/M/maximum-number-of-items-from-sale-i)
 * [Maximum profit from trading stocks with discounts](../Solutions/M/maximum-profit-from-trading-stocks-with-discounts)
 * [Maximum value of k coins from piles](../Solutions/M/maximum-value-of-k-coins-from-piles)
 * [Number of great partitions](../Solutions/N/number-of-great-partitions)
@@ -362,6 +364,7 @@
 * [2 keys keyboard](../Solutions/0-9/2-keys-keyboard)
 * [Count the number of ideal arrays](../Solutions/C/count-the-number-of-ideal-arrays)
 * [Largest divisible subset](../Solutions/L/largest-divisible-subset)
+* [Maximum number of items from sale i](../Solutions/M/maximum-number-of-items-from-sale-i)
 
 ## <a id="partial-bottom-up">Partial bottom-up</a>
 * [Decremental string concatenation](../Solutions/D/decremental-string-concatenation)

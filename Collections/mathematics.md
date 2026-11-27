@@ -327,6 +327,7 @@
 * [Greatest common divisor traversal](../Solutions/G/greatest-common-divisor-traversal)
 * [Largest component size by common factor](../Solutions/L/largest-component-size-by-common-factor)
 * [Maximum element sum of a complete subset of indices](../Solutions/M/maximum-element-sum-of-a-complete-subset-of-indices)
+* [Maximum number of items from sale i](../Solutions/M/maximum-number-of-items-from-sale-i)
 * [Minimum changes to make k semi palindromes](../Solutions/M/minimum-changes-to-make-k-semi-palindromes)
 * [Minimum division operations to make array non decreasing](../Solutions/M/minimum-division-operations-to-make-array-non-decreasing)
 * [Minimum jumps to reach end via prime teleportation](../Solutions/M/minimum-jumps-to-reach-end-via-prime-teleportation)
