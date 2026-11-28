@@ -365,6 +365,7 @@
 * [Count the number of ideal arrays](../Solutions/C/count-the-number-of-ideal-arrays)
 * [Largest divisible subset](../Solutions/L/largest-divisible-subset)
 * [Maximum number of items from sale i](../Solutions/M/maximum-number-of-items-from-sale-i)
+* [Maximum number of items from sale ii](../Solutions/M/maximum-number-of-items-from-sale-ii)
 
 ## <a id="partial-bottom-up">Partial bottom-up</a>
 * [Decremental string concatenation](../Solutions/D/decremental-string-concatenation)
