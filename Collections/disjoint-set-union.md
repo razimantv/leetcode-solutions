@@ -19,6 +19,7 @@
 * [Number of good paths](../Solutions/N/number-of-good-paths)
 * [Number of islands](../Solutions/N/number-of-islands)
 * [Power grid maintenance](../Solutions/P/power-grid-maintenance)
+* [Process restricted friend requests](../Solutions/P/process-restricted-friend-requests)
 * [Rank transform of a matrix](../Solutions/R/rank-transform-of-a-matrix)
 * [Redundant connection](../Solutions/R/redundant-connection)
 * [Regions cut by slashes](../Solutions/R/regions-cut-by-slashes)
