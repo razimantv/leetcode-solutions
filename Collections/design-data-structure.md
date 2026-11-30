@@ -1,6 +1,7 @@
 
 # <a id="design-data-structure">Design data structure</a>
 * [All oone data structure](../Solutions/A/all-oone-data-structure)
+* [Apply discount every n orders](../Solutions/A/apply-discount-every-n-orders)
 * [Construct quad tree](../Solutions/C/construct-quad-tree)
 * [Data stream as disjoint intervals](../Solutions/D/data-stream-as-disjoint-intervals)
 * [Design a food rating system](../Solutions/D/design-a-food-rating-system)
