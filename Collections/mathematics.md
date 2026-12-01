@@ -152,6 +152,7 @@
 * [Kth smallest amount with single denomination combination](../Solutions/K/kth-smallest-amount-with-single-denomination-combination)
 * [Sorted gcd pair queries](../Solutions/S/sorted-gcd-pair-queries)
 * [Subsequences with a unique middle mode i](../Solutions/S/subsequences-with-a-unique-middle-mode-i)
+* [Ugly number iii](../Solutions/U/ugly-number-iii)
 
 ## <a id="composition-of-operations">Composition of operations</a>
 * [Bitwise xor of all pairings](../Solutions/B/bitwise-xor-of-all-pairings)
@@ -288,10 +289,12 @@
 * [Maximum subarray with equal products](../Solutions/M/maximum-subarray-with-equal-products)
 * [Minimum increments for target multiples in an array](../Solutions/M/minimum-increments-for-target-multiples-in-an-array)
 * [Replace non coprime numbers in array](../Solutions/R/replace-non-coprime-numbers-in-array)
+* [Ugly number iii](../Solutions/U/ugly-number-iii)
 
 ### <a id="inclusion-exclusion">Inclusion-exclusion</a>
 * [Kth smallest amount with single denomination combination](../Solutions/K/kth-smallest-amount-with-single-denomination-combination)
 * [Sorted gcd pair queries](../Solutions/S/sorted-gcd-pair-queries)
+* [Ugly number iii](../Solutions/U/ugly-number-iii)
 
 ### <a id="modular-exponentiation-inverse">Modular exponentiation/inverse</a>
 * [Apply operations to maximize score](../Solutions/A/apply-operations-to-maximize-score)

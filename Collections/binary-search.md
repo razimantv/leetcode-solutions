@@ -94,6 +94,7 @@
 * [Sorted gcd pair queries](../Solutions/S/sorted-gcd-pair-queries)
 * [Split array largest sum](../Solutions/S/split-array-largest-sum) ⭐ 
 * [Two best non overlapping events](../Solutions/T/two-best-non-overlapping-events)
+* [Ugly number iii](../Solutions/U/ugly-number-iii)
 * [Zero array transformation ii](../Solutions/Z/zero-array-transformation-ii)
 
 ## <a id="c---set">C++ set</a>
