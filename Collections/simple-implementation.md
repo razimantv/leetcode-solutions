@@ -104,6 +104,7 @@
 * [Find triangular sum of an array](../Solutions/F/find-triangular-sum-of-an-array)
 * [Find winner on a tic tac toe game](../Solutions/F/find-winner-on-a-tic-tac-toe-game)
 * [Find words containing character](../Solutions/F/find-words-containing-character)
+* [First matching character from both ends](../Solutions/F/first-matching-character-from-both-ends)
 * [Fizz buzz](../Solutions/F/fizz-buzz)
 * [Flipping an image](../Solutions/F/flipping-an-image)
 * [Fruits into baskets ii](../Solutions/F/fruits-into-baskets-ii)
