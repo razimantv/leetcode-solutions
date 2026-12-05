@@ -12,6 +12,7 @@
 * [Recover a tree from preorder traversal](../Solutions/R/recover-a-tree-from-preorder-traversal)
 * [Removing stars from a string](../Solutions/R/removing-stars-from-a-string)
 * [Replace non coprime numbers in array](../Solutions/R/replace-non-coprime-numbers-in-array)
+* [Resulting string after adjacent removals](../Solutions/R/resulting-string-after-adjacent-removals)
 
 ## <a id="depth-first-search">Depth first search</a>
 * [Binary tree inorder traversal](../Solutions/B/binary-tree-inorder-traversal)
