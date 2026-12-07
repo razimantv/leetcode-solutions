@@ -142,6 +142,7 @@
 * [Minimum number of changes to make binary string beautiful](../Solutions/M/minimum-number-of-changes-to-make-binary-string-beautiful)
 * [Minimum number of coins to be added](../Solutions/M/minimum-number-of-coins-to-be-added)
 * [Minimum number of days to make m bouquets](../Solutions/M/minimum-number-of-days-to-make-m-bouquets)
+* [Minimum number of food buckets to feed the hamsters](../Solutions/M/minimum-number-of-food-buckets-to-feed-the-hamsters)
 * [Minimum number of groups to create a valid assignment](../Solutions/M/minimum-number-of-groups-to-create-a-valid-assignment)
 * [Minimum number of increments on subarrays to form a target array](../Solutions/M/minimum-number-of-increments-on-subarrays-to-form-a-target-array)
 * [Minimum number of k consecutive bit flips](../Solutions/M/minimum-number-of-k-consecutive-bit-flips)
