@@ -98,6 +98,7 @@
 * [Maximum number of removable characters](../Solutions/M/maximum-number-of-removable-characters)
 * [Number of matching subsequences](../Solutions/N/number-of-matching-subsequences)
 * [Remove duplicate letters](../Solutions/R/remove-duplicate-letters)
+* [Subsequence after one replacement](../Solutions/S/subsequence-after-one-replacement)
 * [Subsequence with the minimum score](../Solutions/S/subsequence-with-the-minimum-score)
 
 ## <a id="suffix-array">Suffix array</a>

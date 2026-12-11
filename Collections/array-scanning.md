@@ -154,6 +154,7 @@
 ### <a id="element-exclusion">Element exclusion</a>
 * [Construct product matrix](../Solutions/C/construct-product-matrix)
 * [Maximum or](../Solutions/M/maximum-or)
+* [Subsequence after one replacement](../Solutions/S/subsequence-after-one-replacement)
 
 ## <a id="in-place-modification">In-place modification</a>
 * [Duplicate zeros](../Solutions/D/duplicate-zeros)
