@@ -94,6 +94,7 @@
 * [Coin change](../Solutions/C/coin-change)
 * [Coin change 2](../Solutions/C/coin-change-2)
 * [Count beautiful splits in an array](../Solutions/C/count-beautiful-splits-in-an-array)
+* [Count fertile pyramids in a land](../Solutions/C/count-fertile-pyramids-in-a-land)
 * [Count special triplets](../Solutions/C/count-special-triplets)
 * [Count submatrices with all ones](../Solutions/C/count-submatrices-with-all-ones)
 * [Count the number of inversions](../Solutions/C/count-the-number-of-inversions)
@@ -261,6 +262,7 @@
 
 ## <a id="grid">Grid</a>
 * [Check if there is a valid parentheses string path](../Solutions/C/check-if-there-is-a-valid-parentheses-string-path)
+* [Count fertile pyramids in a land](../Solutions/C/count-fertile-pyramids-in-a-land)
 * [Count paths with the given xor value](../Solutions/C/count-paths-with-the-given-xor-value)
 * [Maximum amount of money robot can earn](../Solutions/M/maximum-amount-of-money-robot-can-earn)
 * [Maximum difference score in a grid](../Solutions/M/maximum-difference-score-in-a-grid)
