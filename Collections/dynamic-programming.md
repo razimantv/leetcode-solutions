@@ -39,6 +39,7 @@
 * [Jump game ii](../Solutions/J/jump-game-ii)
 * [Longest arithmetic subsequence](../Solutions/L/longest-arithmetic-subsequence)
 * [Longest arithmetic subsequence of given difference](../Solutions/L/longest-arithmetic-subsequence-of-given-difference)
+* [Longest non decreasing subarray after replacing at most one element](../Solutions/L/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
 * [Longest string chain](../Solutions/L/longest-string-chain)
 * [Longest unequal adjacent groups subsequence i](../Solutions/L/longest-unequal-adjacent-groups-subsequence-i)
 * [Maximize the number of partitions after operations](../Solutions/M/maximize-the-number-of-partitions-after-operations)

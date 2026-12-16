@@ -71,6 +71,7 @@
 * [Longest alternating subarray](../Solutions/L/longest-alternating-subarray)
 * [Longest even odd subarray with threshold](../Solutions/L/longest-even-odd-subarray-with-threshold)
 * [Longest mountain in array](../Solutions/L/longest-mountain-in-array)
+* [Longest non decreasing subarray after replacing at most one element](../Solutions/L/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
 * [Longest non decreasing subarray from two arrays](../Solutions/L/longest-non-decreasing-subarray-from-two-arrays)
 * [Longest subarray with maximum bitwise and](../Solutions/L/longest-subarray-with-maximum-bitwise-and)
 * [Longest substring of all vowels in order](../Solutions/L/longest-substring-of-all-vowels-in-order)
@@ -153,6 +154,7 @@
 
 ### <a id="element-exclusion">Element exclusion</a>
 * [Construct product matrix](../Solutions/C/construct-product-matrix)
+* [Longest non decreasing subarray after replacing at most one element](../Solutions/L/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
 * [Maximum or](../Solutions/M/maximum-or)
 * [Subsequence after one replacement](../Solutions/S/subsequence-after-one-replacement)
 
