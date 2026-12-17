@@ -154,6 +154,7 @@
 
 ### <a id="element-exclusion">Element exclusion</a>
 * [Construct product matrix](../Solutions/C/construct-product-matrix)
+* [Longest arithmetic sequence after changing at most one element](../Solutions/L/longest-arithmetic-sequence-after-changing-at-most-one-element)
 * [Longest non decreasing subarray after replacing at most one element](../Solutions/L/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
 * [Maximum or](../Solutions/M/maximum-or)
 * [Subsequence after one replacement](../Solutions/S/subsequence-after-one-replacement)

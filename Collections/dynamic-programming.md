@@ -37,6 +37,7 @@
 * [House robber](../Solutions/H/house-robber)
 * [Jump game](../Solutions/J/jump-game)
 * [Jump game ii](../Solutions/J/jump-game-ii)
+* [Longest arithmetic sequence after changing at most one element](../Solutions/L/longest-arithmetic-sequence-after-changing-at-most-one-element)
 * [Longest arithmetic subsequence](../Solutions/L/longest-arithmetic-subsequence)
 * [Longest arithmetic subsequence of given difference](../Solutions/L/longest-arithmetic-subsequence-of-given-difference)
 * [Longest non decreasing subarray after replacing at most one element](../Solutions/L/longest-non-decreasing-subarray-after-replacing-at-most-one-element)
