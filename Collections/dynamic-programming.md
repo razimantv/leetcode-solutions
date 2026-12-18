@@ -212,6 +212,7 @@
 
 ## <a id="complexity-reduction-with-algebra">Complexity reduction with algebra</a>
 * [Minimum cost good caption](../Solutions/M/minimum-cost-good-caption)
+* [Minimum cost to divide array into subarrays](../Solutions/M/minimum-cost-to-divide-array-into-subarrays)
 * [Power of heroes](../Solutions/P/power-of-heroes)
 
 ## <a id="construction">Construction</a>

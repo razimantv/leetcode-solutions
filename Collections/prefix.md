@@ -102,6 +102,7 @@
 * [Maximum xor for each query](../Solutions/M/maximum-xor-for-each-query)
 * [Minimum absolute difference queries](../Solutions/M/minimum-absolute-difference-queries)
 * [Minimum amount of time to collect garbage](../Solutions/M/minimum-amount-of-time-to-collect-garbage)
+* [Minimum cost to divide array into subarrays](../Solutions/M/minimum-cost-to-divide-array-into-subarrays)
 * [Minimum cost to make all characters equal](../Solutions/M/minimum-cost-to-make-all-characters-equal)
 * [Minimum cost to merge stones](../Solutions/M/minimum-cost-to-merge-stones)
 * [Minimum edge weight equilibrium queries in a tree](../Solutions/M/minimum-edge-weight-equilibrium-queries-in-a-tree)
