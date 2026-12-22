@@ -223,6 +223,7 @@
 * [Maximum total damage with spell casting](../Solutions/M/maximum-total-damage-with-spell-casting)
 * [Maximum total importance of roads](../Solutions/M/maximum-total-importance-of-roads)
 * [Minimize length of array using operations](../Solutions/M/minimize-length-of-array-using-operations)
+* [Minimum deletions for at most k distinct characters](../Solutions/M/minimum-deletions-for-at-most-k-distinct-characters)
 * [Minimum deletions to make string k special](../Solutions/M/minimum-deletions-to-make-string-k-special)
 * [Minimum length of anagram concatenation](../Solutions/M/minimum-length-of-anagram-concatenation)
 * [Minimum length of string after operations](../Solutions/M/minimum-length-of-string-after-operations)
