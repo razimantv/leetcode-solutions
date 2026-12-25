@@ -204,6 +204,7 @@
 ### <a id="basic">Basic</a>
 * [Add digits](../Solutions/A/add-digits)
 * [Bulb switcher](../Solutions/B/bulb-switcher)
+* [Bulb switcher ii](../Solutions/B/bulb-switcher-ii)
 * [Check balanced string](../Solutions/C/check-balanced-string)
 * [Check if it is a good array](../Solutions/C/check-if-it-is-a-good-array)
 * [Check if point is reachable](../Solutions/C/check-if-point-is-reachable)
