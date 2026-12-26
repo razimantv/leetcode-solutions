@@ -250,6 +250,7 @@
 * [Subsequences with a unique middle mode i](../Solutions/S/subsequences-with-a-unique-middle-mode-i)
 * [Sum of digit differences of all pairs](../Solutions/S/sum-of-digit-differences-of-all-pairs)
 * [The two sneaky numbers of digitville](../Solutions/T/the-two-sneaky-numbers-of-digitville)
+* [Toggle light bulbs](../Solutions/T/toggle-light-bulbs)
 * [Total characters in string after transformations i](../Solutions/T/total-characters-in-string-after-transformations-i)
 * [Total characters in string after transformations ii](../Solutions/T/total-characters-in-string-after-transformations-ii)
 * [Tuple with same product](../Solutions/T/tuple-with-same-product)
