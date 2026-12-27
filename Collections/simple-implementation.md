@@ -233,6 +233,7 @@
 * [Toeplitz matrix](../Solutions/T/toeplitz-matrix)
 * [Total distance traveled](../Solutions/T/total-distance-traveled)
 * [Total waviness of numbers in range i](../Solutions/T/total-waviness-of-numbers-in-range-i)
+* [Traffic signal color](../Solutions/T/traffic-signal-color)
 * [Ugly number](../Solutions/U/ugly-number)
 * [Unique 3 digit even numbers](../Solutions/U/unique-3-digit-even-numbers)
 * [Valid word](../Solutions/V/valid-word)
