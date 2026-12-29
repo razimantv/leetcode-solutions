@@ -403,6 +403,7 @@
 
 ## <a id="topological-sort">Topological sort</a>
 * [Largest color value in a directed graph](../Solutions/L/largest-color-value-in-a-directed-graph)
+* [Maximum profit from valid topological order in dag](../Solutions/M/maximum-profit-from-valid-topological-order-in-dag)
 
 ## <a id="trees">Trees</a>
 * [All nodes distance k in binary tree](../Solutions/A/all-nodes-distance-k-in-binary-tree)

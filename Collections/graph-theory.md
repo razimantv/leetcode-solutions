@@ -24,6 +24,7 @@
 * [Maximum level sum of a binary tree](../Solutions/M/maximum-level-sum-of-a-binary-tree)
 * [Maximum number of moves to kill all pawns](../Solutions/M/maximum-number-of-moves-to-kill-all-pawns)
 * [Maximum number of non overlapping substrings](../Solutions/M/maximum-number-of-non-overlapping-substrings)
+* [Maximum profit from valid topological order in dag](../Solutions/M/maximum-profit-from-valid-topological-order-in-dag)
 * [Minimum genetic mutation](../Solutions/M/minimum-genetic-mutation)
 * [Minimum moves to capture the queen](../Solutions/M/minimum-moves-to-capture-the-queen)
 * [Minimum moves to clean the classroom](../Solutions/M/minimum-moves-to-clean-the-classroom)
@@ -270,6 +271,7 @@
 ### <a id="dynamic-programming">Dynamic Programming</a>
 * [Largest color value in a directed graph](../Solutions/L/largest-color-value-in-a-directed-graph)
 * [Maximum profit from trading stocks with discounts](../Solutions/M/maximum-profit-from-trading-stocks-with-discounts)
+* [Maximum profit from valid topological order in dag](../Solutions/M/maximum-profit-from-valid-topological-order-in-dag)
 * [Parallel courses iii](../Solutions/P/parallel-courses-iii)
 
 ## <a id="travelling-salesman-problem">Travelling salesman problem</a>
